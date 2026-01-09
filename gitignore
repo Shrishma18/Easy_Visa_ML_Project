@@ -1,0 +1,31 @@
+# Python
+
+**pycache**/ *.py\[cod\] *.pyo *.pyd *.so
+
+# Environments
+
+.env .venv venv/ env/
+
+# Jupyter
+
+.ipynb_checkpoints
+
+# Data
+
+data/\* !data/README.md
+
+# Models
+
+models/\* !models/README.md
+
+# OS / Editor
+
+.DS_Store Thumbs.db .vscode/ .idea/
+
+# Logs
+
+\*.log
+
+# Build
+
+build/ dist/
